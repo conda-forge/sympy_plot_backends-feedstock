@@ -1,13 +1,13 @@
 {% set name = "sympy_plot_backends" %}
-{% set version = "4.2.0" %}
+{% set version = "4.2.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/sympy_plot_backends-{{ version }}.tar.gz
-  sha256: 398c03281bffbbb192d8e16ad4b2073770cc9bf40bd64faf722115fb1a849156
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sympy_plot_backends-{{ version }}.tar.gz
+  sha256: d80058a40a2f1c33637e584c229014bcbe4aeecf9b198ea4f38de6bcf51ec420
 
 build:
   noarch: python
